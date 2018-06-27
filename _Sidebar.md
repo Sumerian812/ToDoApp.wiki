@@ -1,0 +1,1 @@
+Read the performance audit for the ToDo-List App's main competitor to learn how to integrate best performance practices when modifying this application [here](https://github.com/Sumerian812/ToDoApp/blob/wip/ToDoAppAudit.pdf).
