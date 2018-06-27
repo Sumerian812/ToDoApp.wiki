@@ -1,5 +1,3 @@
-# CONTROLLER.JS 
-
 In controller.js the Controller object takes the passed in view and model and acts as a controller between them.
 
 [[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app28.png]]
