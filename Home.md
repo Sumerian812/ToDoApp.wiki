@@ -1,8 +1,8 @@
 # Why ToDo-List App?
 
-The ToDo-List App is build with the **Model-View-Controller** design pattern. The Model represents the stored todos in the user's local storage. The View displays the the stored todos, and sends the user's interactions with the application – such as clicks , new todo input or the editing of existing todos – to the Controller. The Controller in this application provides the model data i.e. the todos to the View; it also interprets the user's actions and assigns specific handler functions to these actions. 
+The ToDo-List App is build with the **Model-View-Controller** design pattern. The Model represents the stored todos in the user's local storage. The View displays the the stored todos, and sends the user's interactions with the application – such as clicks , new todo input or the editing of existing todos – to the Controller. The Controller in this application provides the model data i.e. the todos to the View. It also interprets the user's actions and assigns specific handler functions to these actions. 
 
-By placing the Controller between the View and the Model, the latter two are not dependent on each other. This means, the app can easily be modified, like adding new features, changing the user interface or even allowing for more todo properties such as color coding, or multiple todo lists for different categories. With the Model-View-Controller design pattern, the ToDo-List App is flexible, versatile and can easily be enhanced to serve more complex tasks. 
+By placing the Controller between the View and the Model, the latter two are not dependent on each other. This means, the application can easily be modified; like adding new features, changing the user interface or even allowing for more todo properties such as color coding, or multiple todo lists for different categories. With the Model-View-Controller design pattern, the ToDo-List App is flexible, versatile and can easily be enhanced to serve more complex tasks. 
 
 ***
 
