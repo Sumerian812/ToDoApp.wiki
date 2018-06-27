@@ -28,10 +28,10 @@ If no `id` is provided, a new `id` is generated. A random number is divided by t
 
 [[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app6.png]]
 
-### ´.remove´
+### `.remove`
 
 Receives an `id` and a `callback`; removes an item based on the given id. Gets a reference to the `todos` array, and finds the item with the matching `id`. The item is then removed from the `todos` array.  The database is set to the stringified data and the `callback` calls with the argument ´this´ and the `todos` array. 
 
-### ´.drop´
+### `.drop`
 
 Drops the entire storage. Empties the `todos` array and starts with a new, empty storage. 
