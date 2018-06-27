@@ -1,5 +1,7 @@
 Creates a new model instance and connects it to the user's local storage. 
 
+[[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app17.png]]
+
 ### `.create`
 
 Receives a title and a callback function and creates a new model. The title is the passed in title, otherwise it is an empty string. The callback is either the passed in function, otherwise it is an empty function.
@@ -7,6 +9,8 @@ Receives a title and a callback function and creates a new model. The title is t
 A `.newItem` object is created. The `title` property is the passed in title without the whitespace. Its completed state is by default set to `false`. 
 
 The new item along with the `callback` function is then passed on to the `.save` method of the storage (see [store.js](https://github.com/Sumerian812/ToDoApp/wiki/store.js) `.save`).
+
+[[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app12.png]]
 
 ### `.read`
 
@@ -17,6 +21,8 @@ If the query type is a function, this function is set as the `callback`. Returne
 If the query type is a string or number, it is parsed as an integer to base ten. The `.find` method from storage finds any items in the storage that match the given id/parsed integer and runs the `callback` function (see [store.js](https://github.com/Sumerian812/ToDoApp/wiki/store.js) `.find`). 
 
 The query type can also be an object to match the storage against and run the given `callback`.
+
+[[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app11.png]]
 
 ### `.update`
 
