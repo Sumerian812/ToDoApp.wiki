@@ -16,5 +16,4 @@ By placing the Controller between the View and the Model, the latter two are not
 5. ### [store.js](https://github.com/Sumerian812/ToDoApp/wiki/store.js)
 6. ### [template.js](https://github.com/Sumerian812/ToDoApp/wiki/template.js)
 7. ### [helpers.js](https://github.com/Sumerian812/ToDoApp/wiki/helpers.js)
-8. ### [Performance Audit](https://github.com/Sumerian812/ToDoApp/blob/wip/ToDoAppAudit.pdf)
 
