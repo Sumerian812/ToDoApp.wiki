@@ -2,6 +2,8 @@ Creates a `View` object, which receives the template argument. Within the `View`
 
 Furthermore, the `View` selects all necessary DOM elements for displaying the view such as the todo list, count, clear completed button, main and footer section, toggle all button and new todo input tag. 
 
+[[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app19.png]]
+
 ### `._removeItem`
 
 Receives the item's id and gets a reference to the item with the matching attribute. If the element exists, this child element is removed from the list. 
@@ -18,6 +20,8 @@ If the value for visible is `true`, i.e. the todo count is at least one, the con
 
 Receives the current page. Finds the selected filter's class name in the DOM and sets it to an empty string, thereby making it no longer selected. Finds the filter that contains the current page and sets its class to selected. 
 
+[[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app18.png]]
+
 ### `._elementComplete`
 
 Receives an item's id and a boolean value. Finds the item with the matching id in the list and checks if it exists. If a match exists, and `completed` is `true`, its class is set to `'completed'`. Otherwise, if `completed` is `false`, it is set to an empty string.  
@@ -27,10 +31,14 @@ If `._elementComplete` was triggered through an event and not by clicking the ch
 
 Receives the id and current title of the todo to be edited. Gets a reference to that list item. If it exists in the DOM, its class name is set to the event `'editing'`. A new input element with the class name `'edit'` is created. The new input element is appended as a child element to the list item. Its field is set in focus and the items current title is set as its value.
 
+[[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app16.png]]
+
 ### `._editItemDone`
 
 When the editing of an item is complete, it is queried in the DOM via its id. If it exists, this list item's child node input with the class `edit` is selected and stored in the `input` variable. The input child is then removed from the list item. The class name `'editing'` from the list item is replaced with an empty string. 
 With the `.querySelectorAll` method all labels from the list item are accessed. Each label's content is then set to the new title.
+
+[[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app15.png]]
 
 ### `.render`
 
@@ -39,6 +47,8 @@ Renders the view given a view command and a parameter. Depending on the argument
 Method example: `view.render('updateElementCount', activeTodos)` calls the `.itemCounter` method from the template (see [template.js](https://github.com/Sumerian812/ToDoApp/wiki/template.js) `.itemCounter`). Depending on the number of active todos, a string is returned. This string is then set as the `innerHTML` for the DOM element with the class `'todo-Count'`.
 
 Property example: `view.render('contentBlockVisibility', {visible: todos.total > 0})` checks whether the `parameter.visible` is `true` or `false`. In case of `true`, `'block'` is passed to the `footer` and `main` property of the `View` prototype. Their `style` is set to display `block`; otherwise it is set to display `none`, i.e. the content block is not displayed when no todos exist. 
+
+[[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app14.png]]
 
 ### `._itemId`
 
@@ -52,6 +62,8 @@ If the edit event is not canceled via the escape key (see `._bindItemEditCancel`
 ### `._bindItemEditCancel `
 
 Receives a handler function and defines what happens when an item edit is canceled. If the key event is the escape key, the data attribute `'data-iscanceled'` is set to `true`. The focus from the element is removed and the handler runs with the item's id. 
+
+[[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app13.png]]
 
 ### `.bind`
 
