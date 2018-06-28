@@ -21,4 +21,4 @@ Attaches a `handler` to an event for all elements that match the selector. `hasM
 
 ### `$parent`
 
-Receives an `element` and `tagName`, and finds its parent element. Returns if no parent exists. Otherwise, if the `element`'s parent tag name and the received tag name are the same, the `parentNode` of the received `element` is returned. `window.$parent` receives the returned `parentNode` and `tagName`. 
+Receives an `element` and finds its parent element with the given  `tagName`. Returns if no parent exists. Otherwise, if the `element`'s parent tag name and the received `tagName` match, the `parentNode` of the received `element` is returned. If a parent node exists, but its tag name does not match the passed in tag name, the `element.parentNode` and passed in `tagName` are returned. 
