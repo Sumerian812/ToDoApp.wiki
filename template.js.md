@@ -15,7 +15,7 @@ Sets up the default template as an `<li>` string to be used in the view.
 
 ### `.show`
 
-Receives the `data` to be shown. Loops through the `data`, creates a `defaultTemplate` for each todo, sets `completed` and `checked` to empty strings. If the received todo is completed, the variables `completed` and `checked` are set accordingly. Replaces the templates placeholders with the todo's values. Sets the completed and checked placeholders. Adds the template to the view, returns the view. 
+Receives the `data` to be shown. Loops through the `data`, creates a `defaultTemplate` for each todo, sets `completed` and `checked` to empty strings. If the received todo is completed, the variables `completed` and `checked` are set accordingly. Replaces the templates placeholders with the todo's values. Sets the completed and checked placeholders. For each loop the template is concatenated to the view; when the loop has ended, the view is returned. 
 
 [[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app3.png]]
 
