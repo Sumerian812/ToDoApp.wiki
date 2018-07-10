@@ -48,7 +48,7 @@ Method example: `view.render('updateElementCount', activeTodos)` calls the `.ite
 
 Property example: `view.render('contentBlockVisibility', {visible: todos.total > 0})` checks whether the `parameter.visible` is `true` or `false`. In case of `true`, `'block'` is passed to the `footer` and `main` property of the `View` prototype. Their `style` is set to display `block`; otherwise it is set to display `none`, i.e. the content block is not displayed when no todos exist. 
 
-Via `ViewCommands[viewCmd]()` the passed in `viewCmd` property from the ViewCommands object is accessed.  
+Via `viewCommands[viewCmd]();` the passed in `viewCmd` property from the `ViewCommands` object is accessed.  
 
 [[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app14.png]]
 
