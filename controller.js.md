@@ -36,7 +36,7 @@ Receives the id of the item that is being edited and the edited item title. If t
 
 ### `.editItemCancel`
 
-Cancels the editing mode of an item by finding it via its id and then rendering the the view `.editItemDone` method.
+Cancels the editing mode of an item by finding it via its id and then rendering the the view with the `.editItemDone` method.
 
 [[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app22.png]]
 
