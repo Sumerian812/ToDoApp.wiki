@@ -22,7 +22,7 @@ Reads only the completed items and triggers the view to render these items.
 
 ### `.addItem`
 
-Within the `.addItem` method from the Controller object, the whitespace before and after the title is trimmed. Next, the controller's model property's method `.create` runs. This method renders the view to clear the input field and runs the `._filter` method, which forces a repainting of the todo items. 
+Within the `.addItem` method from the Controller object, if the removing of whitespace from the new item returns an empty string, the function is exited. Otherwise, the controller's model property's method `.create` runs. This method renders the view to clear the input field and runs the `._filter` method, which forces a repainting of the todo items. 
 
 [[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app23.png]]
 
