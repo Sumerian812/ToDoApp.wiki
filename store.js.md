@@ -24,7 +24,7 @@ If an `id` was provided, it finds the object within the `todos` array. For each 
 
 The database is set to the stringified data and the `callback` calls with the argument ´this´ and the `todos` array. 
 
-If no `id` is provided, a new `id` is generated. A random number is divided by the current timestamp to ensure a unique number. The result is converted to a string, which contains the first six numbers after the decimal. The new `id` is then parsed as an integer and set as the new data's id. This object is then pushed into the todos array. The database is set to the stringified data, and the `callback` function calls with the argument ´this´ and the updated data. 
+If no `id` is provided, a new `id` is generated. A random number is divided by the current timestamp to ensure a unique number. The result is converted to a string, which contains the first six numbers after the decimal. The new `id` is then parsed as an integer and set as the new data's id. This object is then pushed into the todos array. The database is set to the stringified data, and the `callback` function calls with the argument `this` and the updated data. 
 
 [[https://github.com/Sumerian812/ToDoApp/blob/wip/DocImages/app6.png]]
 
